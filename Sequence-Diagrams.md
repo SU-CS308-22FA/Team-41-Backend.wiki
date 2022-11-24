@@ -8,3 +8,7 @@
 ![showFeedback](https://user-images.githubusercontent.com/94783125/203714292-af3a34c5-c026-4daf-a6be-caf374eeb8d2.png)
 # Sequence Diagram for Getting TeamsList
 ![2](https://user-images.githubusercontent.com/71351467/203726320-f8cec3d9-92f7-4557-a01c-5a5ef5791ebd.jpg)
+# Sequence Diagram for Getting Fixture
+![1](https://user-images.githubusercontent.com/71351467/203726466-08897de0-f9fe-46bb-aa62-b7024e5ff91b.jpg)
+# Sequence Diagram for Getting All Players of a Team
+![3](https://user-images.githubusercontent.com/71351467/203726588-c1c7d990-2452-483d-97f0-b7fe25609013.jpg)
