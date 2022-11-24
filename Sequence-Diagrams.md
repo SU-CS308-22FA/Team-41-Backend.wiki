@@ -6,3 +6,5 @@
 ![sendFeedback](https://user-images.githubusercontent.com/94783125/203714186-de0f5ee2-d41e-4677-bcf6-f8760295ab9c.png)
 # Sequence Diagram for Viewing Feedback
 ![showFeedback](https://user-images.githubusercontent.com/94783125/203714292-af3a34c5-c026-4daf-a6be-caf374eeb8d2.png)
+# Sequence Diagram for Getting TeamsList
+![2](https://user-images.githubusercontent.com/71351467/203726320-f8cec3d9-92f7-4557-a01c-5a5ef5791ebd.jpg)
