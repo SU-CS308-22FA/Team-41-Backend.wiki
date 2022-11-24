@@ -2,3 +2,7 @@
 ![edelican_sequencediagram1](https://user-images.githubusercontent.com/94699354/203656164-4ce4300d-65fa-4530-a9a3-65decea742fd.png)
 # Sequence Diagram for Getting Referee List
 ![edelican_sequencediagram2](https://user-images.githubusercontent.com/94699354/203656224-f0ab5a8a-edef-4c5f-8f42-cac6cffa17c4.png)
+# Sequence Diagram for Sending a Feedback
+![sendFeedback](https://user-images.githubusercontent.com/94783125/203714186-de0f5ee2-d41e-4677-bcf6-f8760295ab9c.png)
+# Sequence Diagram for Viewing Feedback
+![showFeedback](https://user-images.githubusercontent.com/94783125/203714292-af3a34c5-c026-4daf-a6be-caf374eeb8d2.png)
